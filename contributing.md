@@ -148,6 +148,6 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Valorant · Actualizado 2026-12-15 · Compartido bajo licencia MIT*
+*Valorant · Actualizado 2026-12-16 · Compartido bajo licencia MIT*
 
-<!-- updated 2026-12-15 -->
+<!-- updated 2026-12-16 -->
